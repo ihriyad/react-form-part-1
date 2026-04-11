@@ -27,7 +27,7 @@ const ControlledField = () => {
 
   return (
     <div>
-      <h2>this is ControlledField</h2>
+      <h2>This is ControlledField</h2>
       <form onSubmit={handleControlledField}>
         <input
           type="email"

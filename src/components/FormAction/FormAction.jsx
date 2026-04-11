@@ -7,7 +7,7 @@ const FormAction = () => {
     }
     return (
         <div>
-            <form action={handleAction}>
+            <form action={handleAction}>    
                 <input type="text" placeholder='your name' name='name' />
                 <input type="email" name="email" placeholder='your email' id="" />
                 <input type="submit" value="Submit" />
